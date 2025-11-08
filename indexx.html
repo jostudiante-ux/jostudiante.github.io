@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alojamiento Web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+	<style> /* ======= ESTILOS GENERALES ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #1e1a1a;
+  color: #f5f0f0;
+  line-height: 1.7;
+}
+
+/* ======= CABECERA ======= */
+.header {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header .overlay {
+  background-color: rgba(65, 0, 10, 0.7);
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.header h1 {
+  color: #fbe4e6;
+  font-size: 3em;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+}
+
+.header p {
+  color: #f1cccc;
+  margin-top: 10px;
+}
+
+/* ======= NAVEGACIÓN ======= */
+.nav {
+  background-color: #660000;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.nav a:hover {
+  background-color: #990000;
+  border-radius: 6px;
+}
+
+/* ======= SECCIONES ======= */
+.main {
+  padding: 40px;
+}
+
+.seccion {
+  margin-bottom: 50px;
+}
+
+.seccion h2 {
+  color: #f06262;
+  border-bottom: 2px solid #b81414;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.imagen-central {
+  display: block;
+  margin: 20px auto;
+  max-width: 250px;
+}
+
+.lista {
+  margin-top: 15px;
+  list-style: none;
+  padding-left: 10px;
+}
+
+.lista li {
+  margin-bottom: 10px;
+  color: #ffbfbf;
+}
+
+/* ======= TARJETAS ======= */
+.grid-tipos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background-color: #2b1a1a;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(255, 0, 0, 0.2);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #3d1d1d;
+}
+
+.card h3 {
+  color: #ff6666;
+  margin-bottom: 10px;
+}
+
+/* ======= PIE DE PÁGINA ======= */
+.footer {
+  background-color: #4d0000;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+  color: #f1cccc;
+}
+
+/* ======= RESPONSIVIDAD ======= */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 2.3em;
+  }
+  .main {
+    padding: 20px;
+  }
+}</style>
+</head>
+<body>
+  <header class="header">
+    <div class="overlay">
+      <h1>Alojamiento Web</h1>
+      <p>Comprende qué es, cómo funciona y por qué es esencial para tu presencia digital.</p>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#definicion">Definición</a></li>
+      <li><a href="#tipos">Tipos</a></li>
+      <li><a href="#importancia">Importancia</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main class="main">
+    <section id="definicion" class="seccion">
+      <h2>¿Qué es el alojamiento web?</h2>
+      <p>
+        El <strong>alojamiento web</strong> es un servicio que permite almacenar y publicar sitios web en Internet. 
+        Los proveedores de hosting ofrecen la infraestructura necesaria para que tu sitio sea accesible en todo momento, 
+        gestionando archivos, bases de datos y tráfico de usuarios.
+      </p>
+      <img src="https://d1.awsstatic.com/webteam/architecture-icon_Amazon-EC2_64.5b43c59c3deece19bb13a0b707245df10eb31f41.png" alt="Servidor web" class="imagen-central">
+    </section>
+
+    <section id="tipos" class="seccion tipos">
+      <h2>Tipos de alojamiento web</h2>
+      <div class="grid-tipos">
+        <div class="card">
+          <h3>Hosting compartido</h3>
+          <p>Varios sitios web comparten el mismo servidor. Es económico, pero con recursos limitados.</p>
+        </div>
+        <div class="card">
+          <h3>Hosting dedicado</h3>
+          <p>Un servidor exclusivo para un solo cliente. Ofrece máximo control y rendimiento.</p>
+        </div>
+        <div class="card">
+          <h3>Hosting en la nube</h3>
+          <p>Distribuye los recursos entre varios servidores virtuales. Escalable, flexible y con alta disponibilidad.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="importancia" class="seccion">
+      <h2>¿Por qué es importante?</h2>
+      <p>
+        Contar con un buen alojamiento web garantiza que tu sitio sea rápido, seguro y accesible. 
+        Además, influye en la experiencia del usuario, el posicionamiento SEO y la confiabilidad de tu marca digital.
+      </p>
+      <ul class="lista">
+        <li>✔️ Mejora la velocidad de carga</li>
+        <li>✔️ Aumenta la seguridad de los datos</li>
+        <li>✔️ Facilita la gestión del tráfico web</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <p>&copy; 2025 | Creado por Josué Jiménez — Proyecto de Programación Web</p>
+  </footer>
+</body>
+</html>
